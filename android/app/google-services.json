@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "295518161411",
+    "project_id": "moeen-ea4c0",
+    "storage_bucket": "moeen-ea4c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:295518161411:android:212db4443411d1f6e21c36",
+        "android_client_info": {
+          "package_name": "com.app.moeen_user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6Taepori4lg9EMp4t3bTBrAcKVTwzsvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

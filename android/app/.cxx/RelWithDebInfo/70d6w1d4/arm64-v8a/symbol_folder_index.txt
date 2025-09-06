@@ -1,0 +1,1 @@
+/Users/macbookpro/Documents/GitHub/moeen-user-app/build/app/intermediates/cxx/RelWithDebInfo/70d6w1d4/obj/arm64-v8a

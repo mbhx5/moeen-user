@@ -1,0 +1,2 @@
+/Users/macbookpro/Documents/GitHub/moeen-user-app/android/app/.cxx/Debug/4s593i5s/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/macbookpro/Documents/GitHub/moeen-user-app/android/app/.cxx/Debug/4s593i5s/arm64-v8a/CMakeFiles/rebuild_cache.dir

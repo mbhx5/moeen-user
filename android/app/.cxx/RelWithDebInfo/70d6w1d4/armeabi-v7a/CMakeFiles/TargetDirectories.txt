@@ -1,0 +1,2 @@
+/Users/macbookpro/Documents/GitHub/moeen-user-app/android/app/.cxx/RelWithDebInfo/70d6w1d4/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/macbookpro/Documents/GitHub/moeen-user-app/android/app/.cxx/RelWithDebInfo/70d6w1d4/armeabi-v7a/CMakeFiles/rebuild_cache.dir
